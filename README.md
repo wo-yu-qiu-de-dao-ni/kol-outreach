@@ -1,5 +1,7 @@
 # 站外网红运营（kol-outreach）
 
+> 当前版本 v1.1.0：在 v1.0.0 七阶段闭环基础上吸收实战 SOP——前置三问、四种找号方法、内容核验铁律、门槛分层、去重四维度、来源标注、每周节奏。
+
 **KOL/KOC 全链路运营技能**：发掘 → 筛选 → 建联 → 谈判 → 视频 brief → 数据跟踪 → 复盘，七阶段闭环。为电商平台引流、网红产品背书、品牌社媒曝光，建立可持续站外流量体系。
 
 ## 定位
@@ -37,14 +39,14 @@
 
 ### Hermes
 
-1. 下载 Release 的 `kol-outreach-1.0.0.tgz` 并解压
+1. 下载 Release 的 `kol-outreach-1.1.0.tgz` 并解压
 2. 把 `kol-outreach` 目录放入 Hermes 的 skills 目录（`$HERMES_HOME/skills/`）
 3. 新开会话自动触发
 
 ### DSH
 
 - 桌面版：插件面板 → 添加插件 → 粘贴 `https://github.com/wo-yu-qiu-de-dao-ni/kol-outreach`
-- CLI：下载 Release 的 `dsh-kol-outreach-1.0.0.tgz` → `dsh plugin --profile web add ./dsh-kol-outreach-1.0.0.tgz`
+- CLI：下载 Release 的 `dsh-kol-outreach-1.1.0.tgz` → `dsh plugin --profile web add ./dsh-kol-outreach-1.1.0.tgz`
 - 注入档位：`config.level: full | mini`
 
 ## 数据落点
