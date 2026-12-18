@@ -1,0 +1,5 @@
+- insert:
+    - id: kol-outreach
+      name: dsh-kol-outreach
+      config:
+        level: full
